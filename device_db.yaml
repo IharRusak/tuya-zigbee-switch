@@ -13,8 +13,8 @@
 # - Keep KEYs in (mostly) alphabetical order
 # - Keep attributes in the same order
 
-SWITCH_BSEED_TOUCH_LATCHING_TS0011:
-  human_name: BSEED latching-relays 1-gang touch switch
+SWITCH_MANHOT_Push_Button_TS0011:
+  human_name: MANHOT Zigbee 1-gang Push Button Switch
   category: switch
   power: mains
   neutral: without
