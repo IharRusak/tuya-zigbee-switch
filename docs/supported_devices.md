@@ -42,5 +42,6 @@ Support new devices: [contribute/porting.md](/docs/contribute/porting.md)
 | 🚧 | 📦 | 💡 | ⚡️ | 📲 |  🏭  | Zb&nbsp;Manufacturer <br> Zb&nbsp;Model | Name <br> Z2M&nbsp;page&nbsp;🔗 | Store | Threads | Status |
 | -- | -- | -- | -- | -- | :--: | :-------------------------------------- | :------------------------------ | ----: | ------: | :----- |
 | 🟩 | ✔️ | 🇸 | 🔌 | 🛜 | **TL** | `_TZ3000_3u4hripk` <br> `TS0011` | [MANHOT Zigbee 1-gang Push Button Switch](https://www.zigbee2mqtt.io/devices/TS0011.html) | [`AlEx`](https://www.aliexpress.com/item/1005003324697513.html) | [`#051`](https://github.com/romasku/tuya-zigbee-switch/issues/51) | Supported | 
+| 🟧 | ✔️ | ❓ | 🔌 | 🛜 | **TL** | `_TZ3000_3u4hripk` <br> `TS0011` | [MANHOT Zigbee 1-gang Push Button Switch](https://www.zigbee2mqtt.io/devices/TS0011.html) |   |   |  | 
 
 Data from [`device_db.yaml`](/device_db.yaml)
