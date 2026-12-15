@@ -1,12 +1,12 @@
 [
   {
-    "fileName": "tlc_switch-1.1.3-15b95e9b.zigbee",
+    "fileName": "tlc_switch-1.1.3-1577e3c1.zigbee",
     "fileVersion": 285421568,
     "fileSize": 182386,
-    "url": "https://github.com/IharRusak/tuya-zigbee-switch/raw/e689b062b3791d820359525d4988b965757fd301/bin/router/SWITCH_MANHOT_Push_Button_TS0011/tlc_switch-1.1.3-15b95e9b.zigbee",
+    "url": "https://github.com/IharRusak/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_MANHOT_Push_Button_TS0011/tlc_switch-1.1.3-1577e3c1.zigbee",
     "imageType": 43585,
     "manufacturerCode": 4417,
-    "sha512": "974440b3688ad986f3d14612ac5a8bcef42cee4ac3dd21a4dbae88dd4e9dbdbdd5fedca4bdd11bcdf2b16e0bade546e805e886d1d4da3cae5cfc65e1e0cc83ff",
+    "sha512": "a8f581cabf67dc3a451680f07cabe6935f2472c9004dd35fe0348754e13ce184162a5070d04379f55341cd9fa3845c3ba772eb0b9edd61cc2f6f50f5af8e787a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_3u4hripk",
@@ -14,13 +14,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-15b95e9b-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-1577e3c1-from_tuya.zigbee",
     "fileVersion": 4294967295,
     "fileSize": 182386,
-    "url": "https://github.com/IharRusak/tuya-zigbee-switch/raw/e689b062b3791d820359525d4988b965757fd301/bin/router/SWITCH_MANHOT_Push_Button_TS0011/tlc_switch-1.1.3-15b95e9b-from_tuya.zigbee",
+    "url": "https://github.com/IharRusak/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_MANHOT_Push_Button_TS0011/tlc_switch-1.1.3-1577e3c1-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "99b60b0914434e8a7e0d1f5d05f903b61ed348530caaa7f82d2425856610c978775f1af99d7d7cc9067b5b4ea17cf002bd480044e7cec69f615890ea39662078",
+    "sha512": "ec0742528eb7c3bf48dc325aadb675ea54bf4f6c7ddf821de91e2b5b81032591371ce53dfe4d7c72326b14e60efbfe47bb55d979706afe72ca35d4d50b732778",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_3u4hripk",
