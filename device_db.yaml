@@ -42,7 +42,7 @@ SWITCH_MANHOT_Push_Button_TS0011:
   store: https://www.aliexpress.com/item/1005003324697513.html
   
 SWITCH_MANHOT_TS0011_3U4HRIPK:
-  human_name: "MANHOT Zigbee 1-gang Push Button Switch"
+  human_name: MANHOT Zigbee 1-gang Push Button Switch
   power: mains
   neutral: without
   device_type: end_device
