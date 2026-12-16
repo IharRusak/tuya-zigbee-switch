@@ -1,5 +1,5 @@
 {
-  "3u4hripk": [
+  "_TZ3000_3u4hripk": [
     {
       "description": "Custom switch (https://github.com/romasku/tuya-zigbee-switch)",
       "modelNames": [
@@ -272,13 +272,11 @@
       "endpointId": [
         2
       ]
-    }
-  ],
-  "_TZ3000_3u4hripk": [
+    },
     {
       "description": "Custom switch (https://github.com/romasku/tuya-zigbee-switch)",
       "modelNames": [
-        "TS0011"
+        "TS0011-custom"
       ],
       "options": {
         "endpointName": {
@@ -289,7 +287,7 @@
     },
     {
       "modelNames": [
-        "TS0011"
+        "TS0011-custom"
       ],
       "exposes": [
         "multiPressResetCount",
@@ -325,7 +323,7 @@
     },
     {
       "modelNames": [
-        "TS0011"
+        "TS0011-custom"
       ],
       "properties": [
         "status",
@@ -361,7 +359,7 @@
     },
     {
       "modelNames": [
-        "TS0011"
+        "TS0011-custom"
       ],
       "exposes": [
         "pressAction",
@@ -504,7 +502,7 @@
     },
     {
       "modelNames": [
-        "TS0011"
+        "TS0011-custom"
       ],
       "exposes": [
         "relayIndicatorMode",

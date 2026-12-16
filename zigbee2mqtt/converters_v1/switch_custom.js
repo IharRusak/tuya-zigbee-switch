@@ -481,7 +481,7 @@ const definitions = [
     },
     {
         zigbeeModel: [
-            "TS0011",
+            "TS0011-custom",
         ],
         model: "TS0011",
         vendor: "Tuya-custom",

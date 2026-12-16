@@ -1,40 +1,26 @@
 [
   {
-    "fileName": "tlc_switch-1.1.3-a06102ab.zigbee",
+    "fileName": "tlc_switch-1.1.3-4476c578.zigbee",
     "fileVersion": 285421568,
     "fileSize": 182386,
-    "url": "https://github.com/IharRusak/tuya-zigbee-switch/raw/32d828f0bc4af0f4e5cf7c05bf3ded59f626f7e8/bin/router/SWITCH_MANHOT_Push_Button_TS0011/tlc_switch-1.1.3-a06102ab.zigbee",
+    "url": "https://github.com/IharRusak/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_MANHOT_Push_Button_TS0011/tlc_switch-1.1.3-4476c578.zigbee",
     "imageType": 43585,
     "manufacturerCode": 4417,
-    "sha512": "ecf178df32c65082090e3b3ffbdbc9bde8d4f2874d798bd1a37e2d0928926dee5166b183df7004073421778934900ece5a39dac52e2c2aa55805a14c4175fd94",
+    "sha512": "20016354b2d3c40d043f0bae92d738e3854113782a297f9d66118fdc95a8c26bd4575a49bd7a3aaf82636cd3065ef64f90db35c448243bb7ecaf9e9a8ecfa7c8",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_3u4hripk",
-      "3u4hripk"
+      "_TZ3000_3u4hripk"
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-a06102ab-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-4476c578-from_tuya.zigbee",
     "fileVersion": 4294967295,
     "fileSize": 182386,
-    "url": "https://github.com/IharRusak/tuya-zigbee-switch/raw/32d828f0bc4af0f4e5cf7c05bf3ded59f626f7e8/bin/router/SWITCH_MANHOT_Push_Button_TS0011/tlc_switch-1.1.3-a06102ab-from_tuya.zigbee",
+    "url": "https://github.com/IharRusak/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_MANHOT_TS0011_3U4HRIPK/tlc_switch-1.1.3-4476c578-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "bd260baea804e572a171cdfe7fdc2e4621799bbc04d983c3168dd81f4d2d64ae8c54d3d900532e47a0b066cea97e56af7a291bf686dc71a21e62ed97229d705a",
-    "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-    "manufacturerName": [
-      "_TZ3000_3u4hripk",
-      "3u4hripk"
-    ]
-  },
-  {
-    "fileName": "tlc_switch-1.1.3-a06102ab-from_tuya.zigbee",
-    "fileVersion": 4294967295,
-    "fileSize": 182386,
-    "url": "https://github.com/IharRusak/tuya-zigbee-switch/raw/32d828f0bc4af0f4e5cf7c05bf3ded59f626f7e8/bin/router/SWITCH_MANHOT_TS0011_3U4HRIPK/tlc_switch-1.1.3-a06102ab-from_tuya.zigbee",
-    "imageType": 54179,
-    "manufacturerCode": 4417,
-    "sha512": "de97969c4caca29f5384329bc1a0e670041f93919f1a623e1632f08fb59f88ee9b36a24c87ad2bd9ee374a7fc19f3e72e2c46c5664b7e39143b2205988ee22aa",
+    "sha512": "7db7d8bbf807b970be7968b4a58cd156da42e904f01beee10fa65b57dfe382a9f9d4e078709d77ec8e2813a3a2267f9d03a29c81df9d039e2a2fd4f163f3af5a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_3u4hripk",
