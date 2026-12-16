@@ -53,7 +53,7 @@ SWITCH_MANHOT_TS0011_3U4HRIPK:
   stock_converter_model: TS0011
   tuya_module: ZTU
   mcu_family: Telink
-  config_str: _TZ3000_3u4hripk;TS0011;LD4;SB4u;RC3A0;IC2i;LP50;M;
+  config_str: _TZ3000_3u4hripk;TS0011;LD4i;SB4u;RC3A0;IC2i;LP50;M;
   stock_manufacturer_id: 4417
   stock_image_type: 54179
   firmware_image_type: 54179
