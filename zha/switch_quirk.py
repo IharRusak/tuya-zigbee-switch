@@ -277,8 +277,9 @@ class CustomWindowCoveringCluster(CustomCluster, WindowCovering):
 ``````````````````````````````````````````````````````````````````'''
 
 CONFIGS = [
+    "_TZ3000_3u4hripk;TS0011-MHB;LD4i;SB4u;RC3A0;IC2i;LP50;M;",
     "_TZ3000_3u4hripk;TS0011-custom;LD4i;SB4u;RC3A0;IC2i;LP50;M;",
-    "_TZ3000_3u4hripk;TS0011-custom;LD4i;SB4u;RC3A0;IC2i;LP50;M;",
+    "_TZ3000_3u4hripk;TS0011-MH;LD4i;SB4u;RC3A0;IC2i;LP50;M;",
 ]
 
 for config in CONFIGS:
